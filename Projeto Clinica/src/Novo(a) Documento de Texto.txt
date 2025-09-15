@@ -1,0 +1,7 @@
+GerenciadorClinica
+└── src
+    ├── Paciente.java
+    ├── FilaDeAtendimento.java
+    ├── PilhaHistoricoAtendimentos.java
+    └── GerenciadorClinica.java
+
